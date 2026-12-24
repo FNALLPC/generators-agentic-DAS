@@ -1,0 +1,30 @@
+carpentry: 'swc'
+title: 'Agentic Monte Carlo Generation: Leptoquark Pairs to NanoAOD'
+created: 2026-12-23
+keywords: 'CMS, Monte Carlo, generators, LHE, gridpack, NanoAOD, leptoquark, AI agents, Software Carpentry'
+life_cycle: 'pre-alpha'
+license: 'CC-BY 4.0'
+source: 'https://github.com/FNALLPC/generators-agentic-DAS'
+branch: 'main'
+contact: 'LHC Physics Center at Fermilab, FNALLPC'
+
+episodes:
+- introduction.md
+- physics-target.md
+- checks-before-running.md
+- process-and-gridpack.md
+- mass-check.md
+- chain-and-test-job.md
+- production-and-submission.md
+- analysis.md
+- checking-agent-work.md
+
+learners:
+- setup.md
+- reference.md
+
+instructors:
+- instructor-notes.md
+
+profiles:
+- learner-profiles.md

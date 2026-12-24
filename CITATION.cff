@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Agentic Monte Carlo Generation: Leptoquark Pairs to NanoAOD"
+message: >-
+  Please cite this lesson using the information in this file
+  when you refer to it in publications, and/or if you
+  re-use, adapt, or expand on the content in your own
+  training material.
+type: dataset
+authors:
+  - name: "LHC Physics Center at Fermilab (FNALLPC)"
+abstract: >-
+  A short exercise for CMS Data Analysis School students on driving a
+  Monte Carlo chain with an AI agent: pair production of 1 TeV scalar
+  leptoquarks, from a MadGraph5_aMC@NLO gridpack to NanoAOD and a
+  reconstructed mass, with the checks that catch agent errors.
+license: CC-BY-4.0
