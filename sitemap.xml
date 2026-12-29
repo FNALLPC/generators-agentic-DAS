@@ -13,6 +13,9 @@
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/aio.html</loc>
+  </url>
+  <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/analysis.html</loc>
   </url>
   <url>
@@ -26,6 +29,9 @@
   </url>
   <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/citation.html</loc>
+  </url>
+  <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/images.html</loc>
   </url>
   <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/index.html</loc>
@@ -43,6 +49,9 @@
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/aio.html</loc>
+  </url>
+  <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/analysis.html</loc>
   </url>
   <url>
@@ -58,10 +67,19 @@
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/citation.html</loc>
   </url>
   <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/images.html</loc>
+  </url>
+  <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/index.html</loc>
   </url>
   <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/instructor-notes.html</loc>
+  </url>
+  <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/key-points.html</loc>
   </url>
   <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/mass-check.html</loc>
@@ -85,7 +103,13 @@
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor/s1_lq_prompt.html</loc>
   </url>
   <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/instructor-notes.html</loc>
+  </url>
+  <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://FNALLPC.github.io/generators-agentic-DAS/key-points.html</loc>
   </url>
   <url>
     <loc>https://FNALLPC.github.io/generators-agentic-DAS/mass-check.html</loc>
